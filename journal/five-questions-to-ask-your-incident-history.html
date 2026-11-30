@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Five questions to ask your incident history — easylog Journal</title>
+<meta name="description" content="Postmortems look at one event. These questions look at all of them together.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Instrument+Serif:ital@1&display=swap">
+<link rel="stylesheet" href="journal.css">
+</head>
+<body>
+<header class="bar">
+  <a href="../index.html" class="logo" aria-label="easylog home"><img src="../logo.svg" alt=""></a>
+  <a href="../index.html#journal" class="back glass"><span aria-hidden="true">←</span>Journal</a>
+</header>
+
+<main>
+  <header class="head">
+    <p class="meta"><span>Journal</span><time datetime="2026-10-03">Oct 3, 2026</time><span>6 min read</span></p>
+    <h1>Five questions to ask your <em>incident</em> history</h1>
+    <p class="dek">Postmortems look at one event. These questions look at all of them together.</p>
+  </header>
+
+  <article class="article">
+<p>A single incident review answers what went wrong this time. The bigger lessons only show up when you line up every incident you have and read them side by side. Here are five questions worth asking of that history.</p>
+<h2><span class="n">01</span>What happened first?</h2>
+<p>Find the earliest signal for each incident, not the alert that woke someone up. The gap between the two is often the most useful number you will find.</p>
+<h2><span class="n">02</span>What keeps coming back?</h2>
+<p>Group incidents by the component or change that started them. A cause that appears three times is not bad luck. It is a pattern asking to be fixed properly.</p>
+<h2><span class="n">03</span>When do they cluster?</h2>
+<p>Lay incidents on a calendar. Clusters around releases, quarter ends or holidays say more about process than about code.</p>
+<blockquote>A cause that appears three times is not bad luck.</blockquote>
+<h2><span class="n">04</span>Which fixes held?</h2>
+<p>Check what happened after each remediation. Some fixes end a problem for good, others only move it. The history shows the difference plainly.</p>
+<h2><span class="n">05</span>What did we stop seeing?</h2>
+<p>Silence is data too. If a whole class of incident disappeared, find out why, and make sure it was a fix and not a muted alert.</p>
+</article>
+
+  <a href="structure-without-losing-the-story.html" class="next">
+    <small>Next in the Journal</small>
+    <strong>Structure without losing the story</strong>
+    <span class="arrow" aria-hidden="true">→</span>
+  </a>
+</main>
+
+<footer class="footer">
+  <span>© 2026 easylog</span>
+  <a href="../index.html#main">Back to top of site</a>
+</footer>
+</body>
+</html>

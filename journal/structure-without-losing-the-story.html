@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Structure without losing the story — easylog Journal</title>
+<meta name="description" content="Tidy data is easy to query and easy to misread. The context is worth keeping too.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Instrument+Serif:ital@1&display=swap">
+<link rel="stylesheet" href="journal.css">
+</head>
+<body>
+<header class="bar">
+  <a href="../index.html" class="logo" aria-label="easylog home"><img src="../logo.svg" alt=""></a>
+  <a href="../index.html#journal" class="back glass"><span aria-hidden="true">←</span>Journal</a>
+</header>
+
+<main>
+  <header class="head">
+    <p class="meta"><span>Journal</span><time datetime="2026-09-15">Sep 15, 2026</time><span>4 min read</span></p>
+    <h1>Structure without losing the <em>story</em></h1>
+    <p class="dek">Tidy data is easy to query and easy to misread. The context is worth keeping too.</p>
+  </header>
+
+  <article class="article">
+<p>There is a moment in every data project where the raw records get cleaned into neat tables. Columns are named, types are fixed, outliers are dropped. Everything becomes easier to query, and something quietly goes missing.</p>
+<p>What goes missing is the story: the note a technician typed in the free-text field, the odd timestamp that marked a manual restart, the duplicate entry that was really two people reacting to the same alarm.</p>
+<h2>Keep a thread back to the source</h2>
+<p>The simplest safeguard is to never let a structured row lose track of where it came from. Every number in a report should lead back, in one step, to the original record that produced it.</p>
+<blockquote>Every number in a report should lead back to the record that produced it.</blockquote>
+<h2>Let the odd parts stay odd</h2>
+<p>Outliers are often where the interesting history lives. Rather than deleting them, mark them, and keep them one click away from the clean view.</p>
+<p>Structure is what makes decisions possible. Context is what makes them right. EASYLOG is designed to give you both at once: tidy enough to act on, honest enough to trust.</p>
+</article>
+
+  <a href="why-old-logs-are-worth-keeping.html" class="next">
+    <small>Next in the Journal</small>
+    <strong>Why old logs are worth keeping</strong>
+    <span class="arrow" aria-hidden="true">→</span>
+  </a>
+</main>
+
+<footer class="footer">
+  <span>© 2026 easylog</span>
+  <a href="../index.html#main">Back to top of site</a>
+</footer>
+</body>
+</html>
